@@ -2,8 +2,8 @@
 title: PowerShell无法识别npm的解决方法
 slug: powershell-npm
 date: 2026-12-17 02:41
-status: draft
-draft: true
+status: published
+draft: false
 categories:
   - 测试
 tags:
