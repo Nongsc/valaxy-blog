@@ -1,5 +1,6 @@
 import type { UserThemeConfig } from 'valaxy-theme-yun'
 import { defineValaxyConfig } from 'valaxy'
+import type { ThemeUserConfig } from 'valaxy-theme-sakura'
 
 // add icons what you will need
 const safelist = [
@@ -12,7 +13,7 @@ const safelist = [
 export default defineValaxyConfig<UserThemeConfig>({
   // site config see site.config.ts
 
-  theme: 'yun',
+  theme: "sakura",
 
   themeConfig: {
     banner: {
