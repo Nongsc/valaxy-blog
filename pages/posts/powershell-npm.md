@@ -15,8 +15,11 @@ cover:
   height: 1080
   alt: 20220405142200_6123e
 pin: true
-description: " cmd 中能用但 PowerShell 里不行，是因为 PowerShell 有一套自己的“安全规则”，默认情况下为了保护系统安全，会阻止运行一些脚本。这虽然是个安全特性，但有时会挡到我们正常使用 np"
 ---
+
+# PowerShell无法识别npm的解决方法
+
+![20220405142200_6123e](https://cos.livejourney.cn/blog/2026/12/20261216-8a2e5d4ff2694d9990788ef75c673602.jpg)
 
 
 在 cmd 中能用但 PowerShell 里不行，是因为 PowerShell 有一套自己的“安全规则”，默认情况下为了保护系统安全，会阻止运行一些脚本。这虽然是个安全特性，但有时会挡到我们正常使用 npm。
