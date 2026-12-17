@@ -9,12 +9,8 @@ categories:
 tags:
   - PowerShell
 comment: false
-cover:
-  src: https://cos.livejourney.cn/blog/2026/12/20261216-8a2e5d4ff2694d9990788ef75c673602.jpg
-  width: 1080
-  height: 1080
-  alt: 20220405142200_6123e
 pin: true
+cover: https://cos.livejourney.cn/blog/2026/12/20261216-8a2e5d4ff2694d9990788ef75c673602.jpg
 ---
 
 # PowerShell无法识别npm的解决方法
