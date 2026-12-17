@@ -8,12 +8,13 @@ categories:
   - 测试
 tags:
   - PowerShell
-comment: true
+comment: false
 cover:
   src: https://cos.livejourney.cn/blog/2026/12/20261216-8a2e5d4ff2694d9990788ef75c673602.jpg
   width: 1080
   height: 1080
   alt: 20220405142200_6123e
+pin: true
 ---
 
 # PowerShell无法识别npm的解决方法
@@ -50,6 +51,10 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ● 重启 VS Code：如果你是在 VS Code 的终端里遇到问题，可以先试试重启 VS Code，或者 关闭它当前打开的所有终端会话，再新建一个。
 💎 总结
 这个问题通常与Node.js安装本身无关，核心在于PowerShell的安全策略。
+建议按以下顺序尝试：
+1. 首选方案：修改执行策略（Set-ExecutionPolicy RemoteSigned -Scope CurrentUser）。
+2. 如无效：检查并添加环境变量。
+3. 应急措施：使用 npm.cmd 或切换到 cmd 终端。
 建议按以下顺序尝试：
 1. 首选方案：修改执行策略（Set-ExecutionPolicy RemoteSigned -Scope CurrentUser）。
 2. 如无效：检查并添加环境变量。
