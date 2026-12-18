@@ -51,7 +51,7 @@ export default defineValaxyConfig<UserThemeConfig>({
     ],
 
     footer: {
-      since: 2016,
+      since: 2021,
       beian: {
         enable: true,
         icp: '滇ICP备2024048522号-1',
