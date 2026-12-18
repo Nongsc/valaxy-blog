@@ -32,7 +32,7 @@ export default defineValaxyConfig<UserThemeConfig>({
   themeConfig: {
     banner: {
       enable: true,
-      title: '超级棒棒糖',
+      title: 'Nongsc\'s Blog',
     },
 
     pages: [
@@ -54,8 +54,7 @@ export default defineValaxyConfig<UserThemeConfig>({
       since: 2016,
       beian: {
         enable: true,
-        icp: '苏ICP备17038157号',
-        police: '苏公网安备xxxxxx号',
+        icp: '滇ICP备2024048522号-1',
       },
     },
   },
