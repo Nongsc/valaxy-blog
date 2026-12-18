@@ -13,6 +13,9 @@
   },
   "dependencies": {
     "valaxy": "1.0.0-rc.16",
+    "valaxy-addon-abbrlink": "0.0.1",
+    "valaxy-addon-bangumi": "0.4.0",
+    "valaxy-addon-moments": "0.1.4",
     "valaxy-theme-sakura": "1.0.1",
     "valaxy-theme-yun": "1.0.0-rc.16"
   },

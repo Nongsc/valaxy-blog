@@ -1,7 +1,9 @@
 import type { UserThemeConfig } from 'valaxy-theme-yun'
 import { defineValaxyConfig } from 'valaxy'
 import type { ThemeUserConfig } from 'valaxy-theme-sakura'
-
+import { addonBangumi } from 'valaxy-addon-bangumi'
+import { addonAbbrlink } from 'valaxy-addon-abbrlink'
+import { addonMoments } from 'valaxy-addon-moments'
 // add icons what you will need
 const safelist = [
   'i-ri-home-line',
@@ -11,6 +13,18 @@ const safelist = [
  * User Config
  */
 export default defineValaxyConfig<UserThemeConfig>({
+  addons: [
+    addonBangumi({
+      api: 'https://your-bangumi-api.example.com',
+      bilibiliUid: '1579790',
+      bgmEnabled: false,
+    }), 
+    addonAbbrlink(),  
+    addonMoments({
+      title: '小动态',
+      description: '值得记录的日常',
+    }),
+  ],
   // site config see site.config.ts
 
   theme: "sakura",
